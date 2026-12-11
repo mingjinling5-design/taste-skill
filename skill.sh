@@ -23,7 +23,7 @@ _skill_root="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 if [[ $# -eq 0 ]]; then
   echo "Usage: source ./skill.sh <skill-name>"
   echo "Available skills: ${!SKILLS[@]}"
-  exit 0
+  return 0 2>/dev/null || exit 0
 fi
 
 _skill_path="${SKILLS[$1]-}"
