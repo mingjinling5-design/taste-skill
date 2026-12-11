@@ -1,0 +1,2 @@
+# Bash scripts must stay executable under Git Bash and Unix checkouts.
+*.sh text eol=lf
